@@ -1,1 +1,1 @@
-![image1](https://ixxidesign.azureedge.net/media/2393400/ixxi-lila-and-lola-pinguinprint362_lilaxlola_papersize.jpg)
+![image](https://en.wikipedia.org/wiki/Portable_Network_Graphics#/media/File:PNG_transparency_demonstration_1.png)
